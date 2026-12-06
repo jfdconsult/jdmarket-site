@@ -1,5 +1,5 @@
 window.WC_DATA = {
-  "generated_at": "05/12/2026 18:31",
+  "generated_at": "06/12/2026 02:53",
   "source": "merged_feeds",
   "n_games": 105,
   "wc_regime": {
